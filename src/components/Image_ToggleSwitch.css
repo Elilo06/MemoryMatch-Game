@@ -1,0 +1,76 @@
+
+.image-toggle-container {
+  text-align: center;
+}
+.image-toggle-switch {
+  position: relative;
+  width: 460px;
+  height: 110px;
+  display: inline-block;
+  text-align: left;
+  top: 8px;
+  border: 2px solid #4E468B;
+  border-radius: 100px;
+}
+.image-toggle-checkbox {
+  display: none;
+}
+.image-toggle-label {
+  display: block;
+  overflow: hidden;
+  cursor: pointer;
+  border: 0 solid #bbb;
+  border-radius: 100px;
+}
+.image-toggle-inner {
+  display: block;
+  width: 200%;
+  margin-left: -100%;
+  transition: margin 0.3s ease-in 0s;
+}
+.image-toggle-inner:before,
+.image-toggle-inner:after {
+  float: left;
+  width: 50%;
+  height: 110px;
+  padding: 0;
+  line-height: 110px;
+  color: #fff;
+  font-weight: bold;
+  box-sizing: border-box;
+}
+.image-toggle-inner:before {
+  content: "";
+  background-color: white;
+  background-image: url('/images/animal_icons/elephant.png'); 
+  background-repeat: no-repeat;
+  background-position: 40px center;
+  background-size: 150px;
+}
+.image-toggle-inner:after {
+  content: "";
+  background-color: white;
+  background-image: url('/images/plant_icons/plant13.png'); 
+  background-repeat: no-repeat;
+  background-position: right 65px center;
+  background-size: 100px;
+}
+.image-toggle-switch-knob {
+  display: block;
+  width: 230px;
+  margin: 5px; 
+  background: #4E468B;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 220px; 
+  border: 0 solid #bbb;
+  border-radius: 100px;
+  transition: all 0.3s ease-in 0s;
+}
+.image-toggle-checkbox:checked + .image-toggle-label .image-toggle-inner {
+  margin-left: 0;
+}
+.image-toggle-checkbox:checked + .image-toggle-label .image-toggle-switch-knob {
+  right: 0px;
+}

@@ -1,0 +1,149 @@
+.end-screen-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--background);
+  font-family: 'Inter', 'Roboto', sans-serif;
+  width: 100%;
+  min-height: 50vh;
+}
+
+.end-screen-logo {
+  width: 600px;
+  height: auto;
+  margin-top: 10vh;
+  margin-bottom: 2rem;
+}
+
+.end-screen-columns {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  justify-content: center;
+}
+
+.end-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 4rem 6rem;
+  line-height: 150%;
+}
+
+.end-column:first-child {
+  padding-right: 5vh; 
+}
+
+.end-column:last-child {
+  padding-left: 5vh; 
+}
+.end-screen-content {
+  margin-top: 5vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 4rem 6rem;
+  border-radius: 20px;
+  
+  text-align: center;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.end-screen-icon {
+  width: 290px;
+  height: auto;
+  margin: 2rem;
+  
+}
+
+
+
+.end-screen-title {
+  font-family: "Caveat Brush", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 100px;
+  color: black;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  line-height: 150%;
+  letter-spacing: -0.24px;
+}
+
+.end-screen-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.end-screen-button {
+  padding: 12px 32px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: white;
+  
+  letter-spacing: 1px;
+}
+
+
+
+.home-btn-end {
+  font-family: "Caveat Brush", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 75px;
+  color: black;
+  background-color: var(--teal);
+  width: 337px;
+  height: 121px;
+}
+
+.home-btn-end:hover {
+  background-color: var(--dark-teal);
+  transform: translateY(-2px);
+}
+
+.retry-btn-end {
+  margin-top: 2rem;
+  font-family: "Caveat Brush", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 75px;
+  color: black;
+  background-color: var(--teal);
+  width: 337px;
+  height: 121px;
+}
+
+.retry-btn-end:hover {
+  background-color: var(--dark-teal);
+  transform: translateY(-2px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.end-column-left {
+  transform: translateY(-10vh);
+} 
+
+.end-column-right {
+  transform: translateY(3vh);
+}

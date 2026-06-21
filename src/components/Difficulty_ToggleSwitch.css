@@ -1,0 +1,79 @@
+
+.difficulty-container {
+  text-align: center;
+}
+.difficulty-toggle-switch {
+  position: relative;
+  width: 460px;
+  height: 110px;
+  display: inline-block;
+  text-align: left;
+  top: 8px;
+}
+.difficulty-checkbox {
+  display: none;
+}
+.difficulty-label {
+  display: block;
+  overflow: hidden;
+  cursor: pointer;
+  border: 0 solid #bbb;
+  border-radius: 100px;
+}
+.difficulty-inner {
+  display: block;
+  width: 200%;
+  margin-left: -100%;
+  transition: margin 0.3s ease-in 0s;
+}
+.difficulty-inner:before,
+.difficulty-inner:after {
+  float: left;
+  width: 50%;
+  height: 110px;
+  padding: 0;
+  line-height: 110px;
+  color: #fff;
+  font-weight: bold;
+  box-sizing: border-box;
+}
+.difficulty-inner:before {
+  font-family: "Caveat Brush", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: black;
+  content: "Beginner";
+  padding-left: 40px;
+  background-color: #84C8AE;
+  font-size: 50px;
+}
+.difficulty-inner:after {
+  font-family: "Caveat Brush", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: black;
+  content: "Advanced";
+  padding-right: 40px;
+  background-color: #7F3D77;
+  font-size: 50px;
+  text-align: right;
+}
+.difficulty-switch-knob {
+  display: block;
+  width: 230px;
+  margin: 5px; 
+  background: #fff;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 220px; 
+  border: 0 solid #bbb;
+  border-radius: 100px;
+  transition: all 0.3s ease-in 0s;
+}
+.difficulty-checkbox:checked + .difficulty-label .difficulty-inner {
+  margin-left: 0;
+}
+.difficulty-checkbox:checked + .difficulty-label .difficulty-switch-knob {
+  right: 0px;
+}
